@@ -11,3 +11,7 @@ web_sota/dist/
 target/
 
 _dashboard/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
